@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>纯净装机箱｜旧电脑重装系统指南、Win10 LTSC官方源与翻车急救</title>
+  <meta name="description" content="专注旧电脑拯救与纯净重装系统：提供30秒硬件选系统诊断器、Win10/LTSC/Win11官方纯净镜像源、麒麟改Win10避坑、找不到驱动器与没WiFi急救教程及零广告装机工具包。" />
+  <meta name="keywords" content="重装系统教程,Win10纯净版,Win10 LTSC,旧电脑卡顿,麒麟改Win10,找不到任何驱动器,重装没WiFi,C盘清理" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "纯净装机箱",
+    "description": "旧电脑拯救、纯净重装系统官方源索引与装机报错急救实用站",
+    "inLanguage": "zh-CN"
+  }
+  </script>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="./index.html"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="#advisor">选系统诊断器</a>
+      <a href="#guides">急救与避坑教程</a>
+      <a href="#bootkeys">U盘启动快捷键</a>
+      <a href="#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">● 微软官方原版 · 零流氓全家桶 · 不丢工作资料</div>
+    <h1>旧电脑拯救 · <span>纯净重装系统</span>实用站</h1>
+    <p class="lead">告别广告下载站和流氓弹窗。30 秒测出你的老电脑该装 Win10、LTSC 还是 Win11，附官方纯净镜像源、麒麟改机避坑与装机翻车现场急救方案。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#advisor">⚡ 30秒测选系统</a>
+      <a class="btn btn-outline" href="#toolkit">📦 获取纯净装机工具包</a>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- 1. 30秒互动诊断器 -->
+  <section id="advisor" class="section">
+    <div class="section-header">
+      <h2>⚡ 30 秒旧电脑选系统诊断器</h2>
+      <p>选好你的电脑硬件配置，直接给出最流畅、最不折腾的官方系统版本建议：</p>
+    </div>
+    <div class="tool-card">
+      <div class="form-grid">
+        <div class="field">
+          <label for="ram-select">1. 你的电脑内存大小</label>
+          <select id="ram-select">
+            <option value="8g" selected>8G 内存（常见老笔记本/办公机）</option>
+            <option value="4g">4G 内存（超老机型）</option>
+            <option value="16g">16G 及以上内存</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cpu-select">2. 处理器年代 / 架构</label>
+          <select id="cpu-select">
+            <option value="old" selected>英特尔 4~11 代 / 老锐龙（x86）</option>
+            <option value="new">英特尔 12~14 代 / 新款锐龙（x86）</option>
+            <option value="arm">国产飞腾 / 鲲鹏 / 龙芯（ARM/自研）</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="use-select">3. 日常主要用途</label>
+          <select id="use-select">
+            <option value="office" selected>办公 / 做表 / 看网页 / 网课</option>
+            <option value="game">打游戏 / 必须用微软商店 / Xbox</option>
+            <option value="general">综合家用</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result-box">
+        <div id="advisor-title" class="result-title">✅ 首选推荐：Win10 LTSC 2021 (21H2 官方原版)</div>
+        <div id="advisor-desc" class="result-desc"></div>
+        <div id="advisor-warn" class="result-warn"></div>
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a class="btn btn-dark" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">📦 夸克网盘获取纯净工具包</a>
+          <button class="btn btn-amber" type="button" onclick="copyPasscode()">📋 一键复制提取码：Tfay</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 首批 5 篇核心 SEO 教程与报错急救库 -->
+  <section id="guides" class="section" style="padding-top:12px;">
+    <div class="section-header">
+      <h2>📚 纯净装机避坑 &amp; 常见报错急救库</h2>
+      <p>按搜索频率整理的实战教程，新手动手前先看一遍，少走 3 小时弯路：</p>
+    </div>
+    <div class="card-grid">
+      <a class="article-card" href="./articles/win10-vs-ltsc.html">
+        <div>
+          <span class="card-tag">版本决策</span>
+          <h3>老电脑装 Win10 原版还是 LTSC 2021？8G 内存实测对比</h3>
+          <p>一次讲清 LTSC 精简了什么、为什么 8G 内存老本变丝滑，以及哪 2 类人千万别盲目装 LTSC。</p>
+        </div>
+        <div class="read-more">阅读完整对比 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/kylin-to-win10.html">
+        <div>
+          <span class="card-tag warn">信创避坑</span>
+          <h3>麒麟 / 统信 UOS 改 Win10 避坑指南：这 3 个坑踩了直接黑屏</h3>
+          <p>动手前先查 CPU 是不是 x86 架构，附关 Secure Boot、EXT4 备份资料与政企本网卡驱动提前准备清单。</p>
+        </div>
+        <div class="read-more">查看防变砖步骤 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/pure-windows-iso.html">
+        <div>
+          <span class="card-tag">纯净源索引</span>
+          <h3>别再去百度下系统了！2026 四大真·纯净 Windows 官方渠道</h3>
+          <p>微软官网、Next I Tell You、UUP dump、Massgrave 直链汇总，附 3 招识破广告站流氓全家桶与 Ventoy/Rufus 教程。</p>
+        </div>
+        <div class="read-more">获取 4 大官方源 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/install-rescue.html">
+        <div>
+          <span class="card-tag warn">翻车急救</span>
+          <h3>重装系统提示“找不到任何驱动器”/ 没 WiFi / 蓝屏？5 大急救方案</h3>
+          <p>11~14 代新本关闭 Intel VMD 秒认硬盘、手机 USB 共享网络 1 分钟救活 WiFi、蓝屏代码快速排查。</p>
+        </div>
+        <div class="read-more">立刻现场救急 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/c-drive-clean.html">
+        <div>
+          <span class="card-tag blue">C盘拯救</span>
+          <h3>C 盘爆红千万别乱删！Windows 自带 4 步安全清理立省 30G</h3>
+          <p>不用装第三方清理大师，清掉旧系统残留、微信搬家到 D 盘、关闭休眠文件，顺带教你判断何时该重装纯净版。</p>
+        </div>
+        <div class="read-more">查看 4 步清理法 →</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 3. 懒人工具包夸克网盘直达横幅 -->
+  <section id="toolkit" class="section" style="padding-top:12px;">
+    <div class="cta-banner">
+      <div>
+        <h3>2026 纯净重装系统 <span>懒人工具包 + 保姆手册</span></h3>
+        <p>已按 1-2-3-4 编好号：内含 6 章高清 A4 PDF 避坑手册 + 开源零广告 Ventoy / Rufus 便携版 + CPU-Z 检测工具 + 4 大官方原版镜像直链索引（全部合法干净，无任何捆绑软件）。</p>
+      </div>
+      <div class="cta-right">
+        <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达下载</a>
+        <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 主流品牌 U 盘启动快捷键速查表 -->
+  <section id="bootkeys" class="section" style="padding-top:12px;">
+    <div class="section-header">
+      <h2>⌨️ 主流品牌电脑 U 盘启动 &amp; BIOS 快捷键速查</h2>
+      <p>插上启动盘开机时连续快速敲击对应按键（支持输入品牌关键词实时筛选）：</p>
+    </div>
+    <input id="brand-search" class="search-input" type="text" placeholder="输入品牌快速筛选，如：联想、华硕、惠普、戴尔、华为、小米..." style="margin-bottom:16px;" />
+    <div class="table-wrap">
+      <table id="boot-key-table">
+        <thead>
+          <tr>
+            <th>电脑 / 主板品牌</th>
+            <th>快速选择 U 盘启动键</th>
+            <th>进入 BIOS 设置键</th>
+            <th>常见提示</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><b>联想 / ThinkPad / 拯救者</b></td><td><code>F12</code></td><td><code>F2</code> / <code>F1</code></td><td>部分轻薄本需按 <code>Fn + F12</code></td></tr>
+          <tr><td><b>华硕笔记本 / 灵耀 / 天选</b></td><td><code>ESC</code></td><td><code>F2</code></td><td>台式机华硕主板按 <code>F8</code> 选 U 盘，<code>Del</code> 进 BIOS</td></tr>
+          <tr><td><b>惠普 (HP) / 战66 / 战X</b></td><td><code>F9</code></td><td><code>F10</code></td><td>开机先按 <code>ESC</code> 也可调出启动总菜单</td></tr>
+          <tr><td><b>戴尔 (Dell) / 游匣</b></td><td><code>F12</code></td><td><code>F2</code></td><td>新本如不认盘，进 BIOS 关闭 RAID/VMD 改 AHCI</td></tr>
+          <tr><td><b>华为 MateBook / 荣耀</b></td><td><code>F12</code></td><td><code>F2</code></td><td>重装前务必先去官网下载无线网卡与触控板驱动</td></tr>
+          <tr><td><b>小米 / RedmiBook</b></td><td><code>F12</code></td><td><code>F2</code></td><td>插电源后关机再按开机键连续轻敲</td></tr>
+          <tr><td><b>微星 (MSI)</b></td><td><code>F11</code></td><td><code>Del</code></td><td>主板与游戏本通用</td></tr>
+          <tr><td><b>技嘉 (Gigabyte)</b></td><td><code>F12</code></td><td><code>Del</code></td><td>主板与笔记本通用</td></tr>
+          <tr><td><b>宏碁 (Acer)</b></td><td><code>F12</code></td><td><code>F2</code></td><td>如 F12 无效，先按 F2 进 BIOS 开启 F12 Boot Menu</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · 专注旧电脑拯救与官方纯净重装指南</div>
+    <div>免责声明：本站仅提供微软及开源项目官方公开渠道指引，重装前请务必自行备份重要资料。</div>
+  </div>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>重装系统提示“找不到任何驱动器”/没WiFi/蓝屏？5大翻车现场急救方案｜纯净装机箱</title>
+  <meta name="description" content="重装Win10/Win11卡在“我们找不到任何驱动器”、装完进桌面没有WiFi图标、无限重启或蓝屏INACCESSIBLE_BOOT_DEVICE怎么解决？3分钟现场急救指南。" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "重装系统时提示“我们找不到任何驱动器”怎么办？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "这是11~14代英特尔笔记本默认开启 Intel VMD 导致的。重启进 BIOS 找到 VMD Controller 改为 Disabled 并按 F10 保存重启，硬盘就会立刻出现；或者在选盘界面加载品牌官网下载的 Intel RST 驱动。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "刚重装完系统进桌面没有WiFi图标、搜不到网络怎么解决？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "用普通数据线将手机连到电脑USB口，在手机热点设置中开启「USB网络共享」（安卓和苹果都支持），电脑3秒连上网后去电脑品牌官网下载对应型号的无线网卡驱动安装即可。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="../index.html#advisor">选系统诊断器</a>
+      <a href="../index.html#guides">全部教程</a>
+      <a href="../index.html#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="../index.html">首页</a> &gt; 翻车急救 &gt; 不认盘 / 没 WiFi / 蓝屏</div>
+  <article class="article-shell">
+    <h1>重装系统提示“找不到任何驱动器” / 没 WiFi / 蓝屏？5 大现场急救方案</h1>
+    <div class="article-meta">更新日期：2026-12-06 · 紧急排查：装机卡死时别反复硬拔电源或误删 D 盘</div>
+    <div class="article-body">
+      <p>自己重装系统装到一半突然卡住，99% 都不是电脑硬件坏了，只是缺了个小驱动或 BIOS 开关没调好。按下面 5 种情况直接对号急救：</p>
+
+      <h2>急救 1：选硬盘界面提示「我们找不到任何驱动器」</h2>
+      <p>这是 11~14 代英特尔新笔记本最高发的问题，原因是主板开启了 <b>Intel VMD</b> 磁盘控制，老系统镜像没有内置该驱动。</p>
+      <ul>
+        <li><b>最快法（推荐）</b>：重启狂按 <code>F2</code> / <code>Del</code> 进 BIOS → 在 Advanced 或 Configuration 中找到 <code>VMD Controller</code> → 改为 <code>Disabled</code> → 按 <code>F10</code> 保存重启，硬盘立刻全部出现！</li>
+        <li><b>备选法</b>：如果 BIOS 隐藏了 VMD 开关，用另一台设备去电脑品牌官网下载对应机型的 <code>Intel RST / VMD</code> 驱动解压到 U 盘，在选盘界面点「加载驱动程序」选中该文件夹即可。</li>
+      </ul>
+
+      <h2>急救 2：进桌面没有 WiFi 图标（右下角只有小地球）</h2>
+      <div class="callout info">
+        <b>1 根手机线 1 分钟救活法（没网线、没第二台电脑也能用）：</b><br>
+        1. 用普通充电数据线把手机插到电脑 USB 口；<br>
+        2. 打开手机「设置 → 个人热点」→ 开启 <b>USB 网络共享</b>（安卓/苹果都支持，苹果需点“信任此电脑”）；<br>
+        3. 电脑 3 秒钟连上网！立刻打开浏览器去电脑品牌官网搜你的型号，下载安装「无线网卡驱动」即可。
+      </div>
+
+      <h2>急救 3：装完第一遍自动重启，又回到安装界面无限循环</h2>
+      <p>90% 是因为<strong>启动 U 盘还没拔下来</strong>！直接拔掉 U 盘重启电脑，即可正常进入后续系统初始化配置。</p>
+
+      <h2>急救 4：蓝屏报错 INACCESSIBLE_BOOT_DEVICE</h2>
+      <p>这是 BIOS 硬盘模式（AHCI / VMD）或启动方式（UEFI / Legacy）与刚装的系统不匹配导致。重启进 BIOS 把硬盘模式切回原状态，按 F10 保存重启即可进入桌面。</p>
+
+      <h2>急救 5：装完系统后驱动怎么补最稳？</h2>
+      <p>正确顺序：先连网运行 <b>Windows Update（系统更新）</b> 自动装齐 90% 微软官方签名驱动 → 再去电脑品牌官网按型号补全芯片组、显卡、声卡与触控板驱动。<strong>千万不要乱装杂牌万能驱动工具</strong>，极易带入广告弹窗和驱动冲突蓝屏。</p>
+    </div>
+  </article>
+
+  <section class="cta-banner" style="margin-bottom:20px;">
+    <div>
+      <h3>收藏备用：<span>完整 6 章 PDF 避坑与急救手册</span></h3>
+      <p>含主流品牌 U 盘启动快捷键表、10 项防丢核对单与开源零广告做盘工具，手机电脑随时翻看。</p>
+    </div>
+    <div class="cta-right">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a>
+      <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · <a href="../index.html" style="color:#34D399;">返回首页</a></div>
+    <div>免责声明：仅提供技术排查参考，操作分区前请确认已备份重要文件。</div>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body>
+</html>

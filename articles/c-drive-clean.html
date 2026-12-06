@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C盘爆红千万别乱删！Windows自带4步安全清理立省30G｜纯净装机箱</title>
+  <meta name="description" content="电脑C盘满了变红怎么安全清理？不用第三方清理大师，教你4步清掉Windows.old旧系统残留、微信聊天记录无损搬家到D盘、关闭休眠文件与Temp缓存，顺带避开3个绝对不能删的系统文件夹。" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="../index.html#advisor">选系统诊断器</a>
+      <a href="../index.html#guides">全部教程</a>
+      <a href="../index.html#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="../index.html">首页</a> &gt; C盘拯救 &gt; 4 步安全清理</div>
+  <article class="article-shell">
+    <h1>C 盘爆红千万别乱删！Windows 自带 4 步安全清理，立省 30G 空间</h1>
+    <div class="article-meta">更新日期：2026-12-06 · 适用系统：Windows 10 / Windows 11</div>
+    <div class="article-body">
+      <p>C 盘一变红，打开表格和浏览器都转圈圈。千万别去下各种“极速清理大师”，Windows 系统自己就藏着几个占空间大头，按下面 4 步清理，<strong>零第三方软件、绝对不伤系统</strong>：</p>
+
+      <h2>第 1 步：清理旧系统残留（经常一次省出 15~25G）</h2>
+      <p>打开 <code>设置 → 系统 → 存储 → 临时文件</code>，重点勾选「以前的 Windows 安装（Windows.old）」和「Windows 更新清理」，点击删除文件，完全安全。</p>
+
+      <h2>第 2 步：把微信 / QQ 聊天记录无损搬家到 D 盘</h2>
+      <p>千万别直接去 C 盘手动删文件夹！打开电脑端微信 <code>设置 → 文件管理 → 更改</code>，把默认存储位置改到 D 盘（注意 D 盘剩余空间需大于现有聊天记录大小），微信会自动把几十个 G 无损迁移过去。</p>
+
+      <h2>第 3 步：台式机关掉休眠文件（立省 6~12G）</h2>
+      <p>右键开始菜单打开「终端（管理员）」或 CMD（管理员），输入 <code>powercfg -h off</code> 回车，立刻释放掉庞大的 <code>hiberfil.sys</code> 休眠文件（注：笔记本经常合盖休眠的用户请跳过此步）。</p>
+
+      <h2>第 4 步：清空 %temp% 临时缓存</h2>
+      <p>键盘按 <code>Win + R</code>，输入 <code>%temp%</code> 回车，全选删除里面的临时垃圾，遇到提示正在占用的勾选“跳过”即可。</p>
+
+      <h2>手下留情！C 盘这 3 个文件夹绝对别手动删</h2>
+      <div class="callout warn">
+        ❌ <code>C:\Windows</code>：系统心脏，删错直接蓝屏开不了机。<br>
+        ❌ <code>Program Files / Program Files (x86)</code>：软件本体目录，卸载请去「系统设置 → 应用」。<br>
+        ❌ <code>C:\Users\用户名\AppData</code>：藏着浏览器书签、软件配置与存档，切勿整包删除。
+      </div>
+
+      <h2>清完还是卡成 PPT？说明该换纯净系统了</h2>
+      <p>如果清完不到一周 C 盘又莫名爆红、刚开机内存占用就飙到 70% 以上，或者系统用了 3 年以上堆积了大量广告进程，建议直接用首页的 <a href="../index.html#advisor" style="color:#059669;font-weight:800;">30 秒选系统诊断器 →</a> 挑一版官方纯净系统彻底重装，流畅度比清理工具强十倍。</p>
+    </div>
+  </article>
+
+  <section class="cta-banner" style="margin-bottom:20px;">
+    <div>
+      <h3>准备重装纯净系统？<span>2026 纯净装机懒人工具包</span></h3>
+      <p>内含 6 章高清 PDF 保姆手册 + 零广告 Ventoy / Rufus 便携版 + CPU-Z + 4 大官方原版源直链索引。</p>
+    </div>
+    <div class="cta-right">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a>
+      <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · <a href="../index.html" style="color:#34D399;">返回首页</a></div>
+    <div>免责声明：操作前请确保重要资料已备份。</div>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body>
+</html>
