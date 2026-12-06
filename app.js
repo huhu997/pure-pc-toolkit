@@ -1,7 +1,16 @@
-// 1. 夸克网盘工具包配置（后续更换链接或提取码只需改这里一处，全站自动同步）
+// 1. 变现链接统一配置口（你在任推邦/联盟拿到 CPA 推广链接后，只需替换下方网址即可全站生效）
 const TOOLKIT_CONFIG = {
   quarkUrl: "https://pan.quark.cn/s/e497a90a4de4",
   passcode: "Tfay"
+};
+
+const CPA_LINKS = {
+  quark: "https://pan.quark.cn/s/e497a90a4de4",   // 替换为你的任推邦夸克网盘/浏览器拉新链接
+  doubao: "https://www.doubao.com/download/desktop", // 替换为你的豆包 PC 版拉新链接
+  qianwen: "https://tongyi.aliyun.com/",          // 替换为你的千问 PC 拉新链接
+  huorong: "https://www.huorong.cn/",             // 火绒安全官方（零弹窗口碑引流）
+  wps: "https://www.wps.cn/",                     // 替换为你的 WPS 会员 CPS 推广链接
+  ventoy: "https://pan.quark.cn/s/e497a90a4de4"   // 引导至夸克懒人工具包
 };
 
 function showToast(msg) {
@@ -96,7 +105,25 @@ function initBootKeyFilter() {
   });
 }
 
+// 4. 站内文章实时搜索过滤 & 自动绑定 CPA 链接
+function initArticleSearchAndCpa() {
+  document.querySelectorAll("[data-cpa]").forEach((a) => {
+    const key = a.getAttribute("data-cpa");
+    if (CPA_LINKS[key]) a.href = CPA_LINKS[key];
+  });
+  const searchEl = document.getElementById("article-search");
+  const cards = document.querySelectorAll("#article-grid .article-card");
+  if (!searchEl || !cards.length) return;
+  searchEl.addEventListener("input", () => {
+    const q = searchEl.value.trim().toLowerCase();
+    cards.forEach((card) => {
+      card.style.display = card.innerText.toLowerCase().includes(q) ? "" : "none";
+    });
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initSystemAdvisor();
   initBootKeyFilter();
+  initArticleSearchAndCpa();
 });

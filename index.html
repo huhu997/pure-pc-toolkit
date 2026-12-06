@@ -24,9 +24,10 @@
   <div class="container nav-inner">
     <a class="brand" href="./index.html"><span class="brand-dot"></span>纯净装机箱</a>
     <nav class="nav-links">
+      <a href="#softbar">装机必备软件</a>
       <a href="#advisor">选系统诊断器</a>
-      <a href="#guides">急救与避坑教程</a>
-      <a href="#bootkeys">U盘启动快捷键</a>
+      <a href="#guides">16篇急救教程</a>
+      <a href="#bootkeys">启动快捷键</a>
       <a href="#toolkit">懒人工具包</a>
     </nav>
   </div>
@@ -45,6 +46,52 @@
 </section>
 
 <main class="container">
+
+  <!-- 0. 装机后必备大厂软件推荐栏（零流氓精选 · 预留 CPA 变现口） -->
+  <section id="softbar" class="section" style="padding-bottom:12px;">
+    <div class="section-header" style="margin-bottom:16px;">
+      <h2>🚀 装机后必备大厂软件（零流氓精选）</h2>
+      <p>重装完纯净系统后直接从正规官方渠道补齐日常高频工具，告别广告下载站捆绑：</p>
+    </div>
+    <div class="soft-grid">
+      <a class="soft-item" data-cpa="quark" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">
+        <div class="soft-icon" style="background:#EFF6FF;color:#2563EB;">☁️</div>
+        <div class="soft-name">夸克网盘 / 工具包</div>
+        <div class="soft-sub">装机手册 + 工具直达</div>
+        <span class="soft-btn">官方获取</span>
+      </a>
+      <a class="soft-item" data-cpa="doubao" href="https://www.doubao.com/download/desktop" target="_blank" rel="noopener">
+        <div class="soft-icon" style="background:#ECFDF5;color:#059669;">🤖</div>
+        <div class="soft-name">豆包 PC 客户端</div>
+        <div class="soft-sub">字节旗下 AI 办公助手</div>
+        <span class="soft-btn">免费下载</span>
+      </a>
+      <a class="soft-item" data-cpa="qianwen" href="https://tongyi.aliyun.com/" target="_blank" rel="noopener">
+        <div class="soft-icon" style="background:#F5F3FF;color:#7C3AED;">✨</div>
+        <div class="soft-name">通义千问 AI 助手</div>
+        <div class="soft-sub">阿里旗下文档/效率助手</div>
+        <span class="soft-btn">免费体验</span>
+      </a>
+      <a class="soft-item" data-cpa="huorong" href="https://www.huorong.cn/" target="_blank" rel="noopener">
+        <div class="soft-icon" style="background:#FFF7ED;color:#EA580C;">🛡️</div>
+        <div class="soft-name">火绒安全个人版</div>
+        <div class="soft-sub">零弹窗 + 拦截流氓广告</div>
+        <span class="soft-btn">官网直达</span>
+      </a>
+      <a class="soft-item" data-cpa="wps" href="https://www.wps.cn/" target="_blank" rel="noopener">
+        <div class="soft-icon" style="background:#FEF2F2;color:#DC2626;">📄</div>
+        <div class="soft-name">WPS Office</div>
+        <div class="soft-sub">轻量化全套办公文档</div>
+        <span class="soft-btn">官方下载</span>
+      </a>
+      <a class="soft-item" data-cpa="ventoy" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">
+        <div class="soft-icon" style="background:#F1F5F9;color:#0F172A;">💾</div>
+        <div class="soft-name">Ventoy + Rufus</div>
+        <div class="soft-sub">开源零广告启动盘神器</div>
+        <span class="soft-btn">工具包自取</span>
+      </a>
+    </div>
+  </section>
 
   <!-- 1. 30秒互动诊断器 -->
   <section id="advisor" class="section">
@@ -92,13 +139,14 @@
     </div>
   </section>
 
-  <!-- 2. 首批 5 篇核心 SEO 教程与报错急救库 -->
+  <!-- 2. 16 篇核心 SEO 教程与报错急救库 -->
   <section id="guides" class="section" style="padding-top:12px;">
     <div class="section-header">
-      <h2>📚 纯净装机避坑 &amp; 常见报错急救库</h2>
-      <p>按搜索频率整理的实战教程，新手动手前先看一遍，少走 3 小时弯路：</p>
+      <h2>📚 纯净装机避坑 &amp; 常见报错急救库（16 篇）</h2>
+      <p>按高频搜索词整理的实战教程，支持输入报错代码或关键词实时筛选：</p>
     </div>
-    <div class="card-grid">
+    <input id="article-search" class="search-input" type="text" placeholder="搜索报错或关键词，如：蓝屏、0x0000007b、MBR、BitLocker、打印机、火绒、麒麟、没WiFi..." style="margin-bottom:20px;" />
+    <div id="article-grid" class="card-grid">
       <a class="article-card" href="./articles/win10-vs-ltsc.html">
         <div>
           <span class="card-tag">版本决策</span>
@@ -187,6 +235,60 @@
           <p>不用第三方流氓装机助手！直接将微软原版 ISO 放 D 盘右键装载运行 setup.exe，3 步清空 C 盘不丢 D 盘资料。</p>
         </div>
         <div class="read-more">查看 3 步教程 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/reboot-select-boot-device.html">
+        <div>
+          <span class="card-tag warn">黑屏报错</span>
+          <h3>开机黑屏 Reboot and Select proper Boot device 怎么办？4 步修复</h3>
+          <p>拔 U 盘、调 BIOS 第一启动项、核对 UEFI/Legacy 引导模式与硬盘线松动排查，快速恢复开机。</p>
+        </div>
+        <div class="read-more">查看 4 步修复 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/mbr-to-gpt.html">
+        <div>
+          <span class="card-tag">分区转换</span>
+          <h3>MBR 无损转换 GPT 分区教程：不丢数据 2 种安全方法</h3>
+          <p>装 Win11 报错“选中的磁盘具有 MBR 分区表”？教你用 Windows 自带 MBR2GPT 命令 10 秒无损转 GPT。</p>
+        </div>
+        <div class="read-more">查看无损转换 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/secure-boot-guide.html">
+        <div>
+          <span class="card-tag blue">BIOS常识</span>
+          <h3>BIOS 里的 Secure Boot（安全启动）是什么意思？何时开/关</h3>
+          <p>大白话讲清安全启动的作用，以及 U 盘引导失败、麒麟改 Win10、玩无畏契约时的正确开关姿势。</p>
+        </div>
+        <div class="read-more">查看开关指南 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/bsod-0x0000007b.html">
+        <div>
+          <span class="card-tag warn">蓝屏代码</span>
+          <h3>开机蓝屏 0x0000007b / INACCESSIBLE_BOOT_DEVICE 怎么修？</h3>
+          <p>90% 不用重装！进 BIOS 切换 SATA AHCI / VMD / RAID 硬盘模式，3 分钟直接秒进桌面。</p>
+        </div>
+        <div class="read-more">查看 3 分钟解法 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/huorong-vs-360.html">
+        <div>
+          <span class="card-tag">软件对比</span>
+          <h3>重装完系统装火绒还是 360？老电脑实测占用与弹窗对比</h3>
+          <p>对比火绒安全、Windows Defender 与 360 极速版的内存占用和弹窗拦截，给 8G 老本最安静组合。</p>
+        </div>
+        <div class="read-more">查看对比结论 →</div>
+      </a>
+
+      <a class="article-card" href="./articles/uos-printer-fix.html">
+        <div>
+          <span class="card-tag blue">办公急救</span>
+          <h3>Win10/Win11 共享打印机报错 0x0000011b 怎么解决？1 分钟修复</h3>
+          <p>办公室系统更新后连不上局域网共享打印机？通过注册表新建 RpcAuthnLevelPrivacyEnabled 1 分钟秒修。</p>
+        </div>
+        <div class="read-more">查看 1 分钟修复 →</div>
       </a>
     </div>
   </section>

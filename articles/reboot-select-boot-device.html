@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>开机黑屏出现 Reboot and Select proper Boot device 怎么办？4步修复｜纯净装机箱</title>
+  <meta name="description" content="电脑开机黑屏英文提示 Reboot and Select proper Boot device or Insert Boot Media 怎么办？4步快速排查BIOS启动顺序、硬盘松动、UEFI/Legacy引导模式与系统引导修复。" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"开机出现 Reboot and Select proper Boot device 是什么意思？","acceptedAnswer":{"@type":"Answer","text":"意思是主板找不到可启动的操作系统硬盘。常见原因包括插了普通U盘占用了第一启动项、BIOS启动模式(UEFI/Legacy)错误、硬盘数据线松动或系统引导分区损坏。"}}]}
+  </script>
+</head>
+<body>
+<header class="navbar"><div class="container nav-inner"><a class="brand" href="../index.html"><span class="brand-dot"></span>纯净装机箱</a><nav class="nav-links"><a href="../index.html#softbar">装机必备软件</a><a href="../index.html#guides">全部教程</a><a href="../index.html#toolkit">懒人工具包</a></nav></div></header>
+<main class="container">
+  <div class="breadcrumb"><a href="../index.html">首页</a> &gt; 翻车急救 &gt; Reboot and Select proper Boot device</div>
+  <article class="article-shell">
+    <h1>开机黑屏出现 Reboot and Select proper Boot device 怎么办？4 步排查修复</h1>
+    <div class="article-meta">更新日期：2026-12-06 · 高频故障：找不到启动盘 / 黑屏英文报错</div>
+    <div class="article-body">
+      <p>电脑一开机黑屏只显示一行英文 <code>Reboot and Select proper Boot device or Insert Boot Media in selected Boot device and press a key</code>，别慌，这不是主板烧了，意思是<strong>电脑找不到装有系统的硬盘</strong>。按从易到难 4 步排查：</p>
+      <h2>第 1 步：先拔掉所有 U 盘和移动硬盘重启</h2>
+      <p>最常见乌龙！电脑上插着普通 U 盘或读卡器，主板误把它当成第一启动盘导致报错。全部拔掉后按 <code>Ctrl + Alt + Del</code> 重启试试。</p>
+      <h2>第 2 步：进 BIOS 检查「第一启动项」和启动模式</h2>
+      <div class="callout info">
+        1. 开机狂按 BIOS 键（联想/华硕/戴尔多为 <code>F2</code>，台式机多为 <code>Del</code>）；<br>
+        2. 在 <b>Boot（启动）</b> 菜单里，确认 <code>Windows Boot Manager</code> 或你的系统固态硬盘排在第一位；<br>
+        3. 检查引导模式：Win10/Win11 新系统对应 <code>UEFI</code>，老 Win7 对应 <code>Legacy / CSM</code>，切错必报此错，调对后按 <code>F10</code> 保存重启。
+      </div>
+      <h2>第 3 步：台式机检查硬盘线是否松动</h2>
+      <p>如果 BIOS 的硬盘列表里根本看不到你的固态硬盘，断电打开机箱把 SATA 硬盘线或 M.2 固态重新拔插紧固一次。</p>
+      <h2>第 4 步：引导分区损坏 → 用启动 U 盘重建引导或纯净重装</h2>
+      <p>如果 BIOS 能看到硬盘但依然报错，说明系统引导文件损坏了。借另一台电脑用下方工具包里的 Ventoy 做好启动盘，选「修复计算机 → 启动修复」或直接保住 D 盘重新安装纯净系统即可。</p>
+    </div>
+  </article>
+  <section class="cta-banner" style="margin-bottom:20px;"><div><h3>装机救急必备：<span>2026 纯净装机懒人工具包</span></h3><p>内含 6 章高清 PDF 急救手册 + 零广告 Ventoy / Rufus 便携版 + 4 大官方原版源直链。</p></div><div class="cta-right"><a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a><button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><div>© 2026 纯净装机箱 · <a href="../index.html" style="color:#34D399;">返回首页</a></div><div>免责声明：拆机拔插硬盘前请务必彻底断电。</div></div></footer>
+<script src="../app.js"></script>
+</body>
+</html>
