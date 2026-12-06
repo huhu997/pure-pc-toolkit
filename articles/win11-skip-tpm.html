@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>老电脑提示“无法运行Win11”？Rufus一键跳过TPM 2.0与微软账号限制｜纯净装机箱</title>
+  <meta name="description" content="老电脑装Win11提示不满足最低系统要求、缺少TPM 2.0或强制要求联网登录微软账号怎么办？教你用开源免费的Rufus一键勾选跳过硬件检测与联网限制。" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="../index.html#advisor">选系统诊断器</a>
+      <a href="../index.html#guides">全部教程</a>
+      <a href="../index.html#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="../index.html">首页</a> &gt; 安装技巧 &gt; 跳过 Win11 TPM 2.0 限制</div>
+  <article class="article-shell">
+    <h1>老电脑提示“这台电脑无法运行 Win11”？Rufus 一键跳过 TPM 2.0 与联网限制</h1>
+    <div class="article-meta">更新日期：2026-12-06 · 适用场景：7代及以前老处理器想体验 Win11 24H2</div>
+    <div class="article-body">
+      <p>想给老电脑装 Win11，却在安装界面被拦住提示「这台电脑无法运行 Windows 11」？不需要手动改注册表，用开源免费的 <strong>Rufus</strong> 做启动盘时勾两个复选框就能 10 秒解决。</p>
+
+      <h2>一、Rufus 一键跳过限制 3 步法</h2>
+      <ol>
+        <li>插入一个 ≥16GB 的空 U 盘，打开 <code>rufus-4.16p.exe</code>（已打包在下方懒人工具包中，零广告免安装）；</li>
+        <li>在「引导类型选择」点右侧「选择」，导入从微软官方下载的 Win11 <code>.iso</code> 镜像，分区类型选 <code>GPT</code>，点击「开始」；</li>
+        <li>在弹出的「Windows 用户体验」窗口中，直接勾选：
+          <ul>
+            <li>✅ <b>移除 4GB+ 内存、安全启动和 TPM 2.0 要求</b></li>
+            <li>✅ <b>移除联机 Microsoft 账户要求</b></li>
+            <li>✅ <b>禁用数据收集（跳过隐私问题）</b></li>
+          </ul>
+        </li>
+      </ol>
+      <p>点确定等待刻录完成，用这个 U 盘引导安装就能丝滑跳过所有硬件拦截和强制登录！</p>
+
+      <h2>二、已经进到 Win11 联网界面卡住了怎么办？</h2>
+      <div class="callout info">
+        在「让我们为你连接到网络」界面，按键盘 <code>Shift + F10</code>（部分笔记本按 <code>Fn + Shift + F10</code>）调出黑色命令行窗口，输入：<br>
+        <code>OOBE\BYPASSNRO</code> 后按回车，电脑会自动重启，重启后右下角就会出现「我没有 Internet 连接」，直接创建离线本地账号进桌面！
+      </div>
+
+      <div class="callout warn">
+        <b>诚恳提醒：</b>如果你的老电脑只有 <b>4G 或 8G 内存</b>，强行装 Win11 容易卡顿发热，建议先看 <a href="./win10-vs-ltsc.html" style="color:#DC2626;font-weight:800;">8G 内存选 Win10 原版还是 LTSC 对比 →</a>
+      </div>
+    </div>
+  </article>
+
+  <section class="cta-banner" style="margin-bottom:20px;">
+    <div>
+      <h3>零广告官方工具已备好：<span>Rufus 4.16 + Ventoy + 官方镜像源</span></h3>
+      <p>一键获取《2026纯净装机懒人工具包》，告别假官网捆绑软件。</p>
+    </div>
+    <div class="cta-right">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a>
+      <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · <a href="../index.html" style="color:#34D399;">返回首页</a></div>
+    <div>免责声明：绕过硬件检测安装的 Win11 请注意后续大版本更新兼容性。</div>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body>
+</html>

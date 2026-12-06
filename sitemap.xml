@@ -1,38 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- 上线绑定你的域名后，批量把 your-domain.com 替换为你的真实域名（如 chunjingpc.com） -->
   <url>
-    <loc>https://your-domain.com/</loc>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/articles/win10-vs-ltsc.html</loc>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/win10-vs-ltsc.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/articles/kylin-to-win10.html</loc>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/kylin-to-win10.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/articles/pure-windows-iso.html</loc>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/pure-windows-iso.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/articles/install-rescue.html</loc>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/install-rescue.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://your-domain.com/articles/c-drive-clean.html</loc>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/c-drive-clean.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/bitlocker-recovery.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/win11-skip-tpm.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/no-sound-touchpad.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/win11-rollback-win10.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://huhu997.github.io/pure-pc-toolkit/articles/no-usb-reinstall.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>开机弹出BitLocker恢复密钥怎么办？3步找回48位密钥与关闭教程｜纯净装机箱</title>
+  <meta name="description" content="笔记本更新BIOS或重装系统后突然弹出蓝屏BitLocker恢复密钥输入界面怎么办？教你3步从微软账号找回48位恢复密钥，以及进桌面后彻底关闭BitLocker防止下次锁盘。" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "电脑开机提示输入BitLocker恢复密钥去哪里找？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "用手机或另一台电脑登录 account.microsoft.com/devices/recoverykey，使用这台电脑曾经登录过的微软账号（Outlook/Hotmail/绑定的QQ或手机号）即可直接查到48位数字恢复密钥。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="../index.html#advisor">选系统诊断器</a>
+      <a href="../index.html#guides">全部教程</a>
+      <a href="../index.html#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="../index.html">首页</a> &gt; 翻车急救 &gt; BitLocker 恢复密钥找回</div>
+  <article class="article-shell">
+    <h1>开机弹出 BitLocker 恢复密钥怎么办？3 步找回 48 位密钥与彻底关闭</h1>
+    <div class="article-meta">更新日期：2026-12-06 · 高频机型：戴尔、联想、惠普、Surface、华为新本</div>
+    <div class="article-body">
+      <p>Windows 更新、BIOS 升级或重装系统时，很多品牌新笔记本会突然弹出蓝屏要求输入 <strong>48 位 BitLocker 恢复密钥</strong>。千万别急着格式化整块硬盘，按下面 3 步先找回密钥保住数据：</p>
+
+      <h2>第 1 步：用手机登录微软官方密钥页面查 48 位数字</h2>
+      <div class="callout info">
+        1. 用手机浏览器打开微软官方恢复密钥页：<code>account.microsoft.com/devices/recoverykey</code><br>
+        2. 登录你这台电脑开机激活时绑定的 <b>Microsoft 微软账号</b>；<br>
+        3. 对照电脑蓝屏界面上显示的 <b>「密钥 ID（前 8 位字符）」</b>，找到完全一致的那一行，把对应的 48 位纯数字输进电脑回车即可解锁进入桌面！
+      </div>
+
+      <h2>第 2 步：找不到密钥？检查这 2 个容易遗漏的地方</h2>
+      <ul>
+        <li><b>登录了别人的微软账号</b>：买电脑时如果是店员或家人帮忙激活的，密钥会存在当时登录的那个微软账号里；</li>
+        <li><b>单位/学校邮箱账号</b>：如果是公司配发的笔记本，密钥可能托管在公司 IT 部门的 Azure AD / 域控后台，联系单位 IT 即可查到。</li>
+      </ul>
+
+      <h2>第 3 步：进桌面后立刻关闭 BitLocker（防止下次重装锁死 D 盘）</h2>
+      <p>打开 <code>控制面板 → 系统和安全 → BitLocker 驱动器加密</code>（或 Windows 设置 → 隐私和安全性 → 设备加密），点击「关闭设备加密 / 关闭 BitLocker」，等待进度条解密完成（视硬盘数据量需 5~20 分钟），以后重装系统再也不会被锁盘！</p>
+    </div>
+  </article>
+
+  <section class="cta-banner" style="margin-bottom:20px;">
+    <div>
+      <h3>重装前必看：<span>10 项防丢保命核对单 + 懒人工具包</span></h3>
+      <p>内含 6 章高清 PDF 避坑手册（专门提醒 BitLocker 解密与微信搬家）+ 开源零广告 Ventoy / Rufus 工具。</p>
+    </div>
+    <div class="cta-right">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a>
+      <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · <a href="../index.html" style="color:#34D399;">返回首页</a></div>
+    <div>免责声明：若确实遗失恢复密钥且无备份，系统分区加密数据无法暴力破解，只能重新分区安装系统。</div>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body>
+</html>

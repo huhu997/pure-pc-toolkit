@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>手头没有U盘怎么重装系统？本地硬盘纯净安装3步搞定｜纯净装机箱</title>
+  <meta name="description" content="身边没有闲置U盘怎么给电脑重装纯净Win10/Win11？教你无需U盘、不用第三方流氓装机助手，直接通过本地硬盘挂载官方原版ISO覆盖安装或全新安装的3步安全方案。" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="../index.html#advisor">选系统诊断器</a>
+      <a href="../index.html#guides">全部教程</a>
+      <a href="../index.html#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="../index.html">首页</a> &gt; 安装技巧 &gt; 没 U 盘本地硬盘重装</div>
+  <article class="article-shell">
+    <h1>手头没有 U 盘怎么重装系统？本地硬盘纯净安装 3 步搞定</h1>
+    <div class="article-meta">更新日期：2026-12-06 · 适用前提：当前电脑还能正常开机进入桌面</div>
+    <div class="article-body">
+      <p>想重装系统但手边刚好没有 16G 空 U 盘？千万别去下各种“一键无 U 盘重装大师”（装完满屏广告）。只要你现在还能进桌面，用微软官方原版 <code>.iso</code> 直接在本地硬盘就能 3 步搞定：</p>
+
+      <h2>第 1 步：下载官方纯净 ISO 并放到 D 盘（千万别放 C 盘！）</h2>
+      <p>从 <a href="./pure-windows-iso.html" style="color:#059669;font-weight:800;">4 大官方原版渠道</a> 下载好对应版本的 Windows <code>.iso</code> 镜像文件，<strong>务必保存在 D 盘根目录</strong>（且路径不要带中文乱码），同时提前把桌面、文档和微信资料备份到 D 盘。</p>
+
+      <h2>第 2 步：右键装载镜像，直接运行 setup.exe</h2>
+      <div class="callout info">
+        1. 右键点击下载好的 <code>.iso</code> 文件 → 选择 <b>「装载」</b>（系统会自动虚拟出一个光驱盘符）；<br>
+        2. 双击里面的 <code>setup.exe</code> 启动微软官方安装程序；<br>
+        3. 建议先勾选「更改安装程序下载更新的方式 → 不是现在」，速度会快很多。
+      </div>
+
+      <h2>第 3 步：选择「不保留任何内容」，获得接近全新的纯净 C 盘</h2>
+      <p>在「选择要保留的内容」页面：</p>
+      <ul>
+        <li>如果只是想修复系统报错、保留现有软件 → 选「保留个人文件和应用」；</li>
+        <li>如果想彻底清掉 C 盘流氓软件和陈年垃圾 → 选 <b>「无（不保留任何内容）」</b>（放心，此操作只清空 C 盘，不会动你 D 盘的文件！）。</li>
+      </ul>
+      <p>等待自动重启安装完成后，顺手在「设置 → 系统 → 存储 → 临时文件」里清掉 <code>Windows.old</code>，C 盘立刻清爽如新！</p>
+    </div>
+  </article>
+
+  <section class="cta-banner" style="margin-bottom:20px;">
+    <div>
+      <h3>怕操作踩坑？先领 <span>2026 纯净装机懒人工具包</span></h3>
+      <p>内含 6 章高清 PDF 保姆手册 + 4 大官方原版镜像直链 + 翻车急救方案。</p>
+    </div>
+    <div class="cta-right">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a>
+      <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · <a href="../index.html" style="color:#34D399;">返回首页</a></div>
+    <div>免责声明：如电脑已完全无法进桌面蓝屏死机，仍需借助另一台电脑制作启动 U 盘急救。</div>
+  </div>
+</footer>
+<script src="../app.js"></script>
+</body>
+</html>
