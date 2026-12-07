@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>麒麟/统信UOS改Win10完整避坑指南：CPU架构自查、关安全启动与驱动准备｜纯净装机箱</title>
   <meta name="description" content="单位发的国产麒麟系统或统信UOS电脑想装回Windows 10？动手前必看3大防变砖要点：先查CPU是不是x86架构、BIOS关闭Secure Boot、EXT4数据备份与专属网卡驱动准备。" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="/styles.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,17 +26,17 @@
 <body>
 <header class="navbar">
   <div class="container nav-inner">
-    <a class="brand" href="../index.html"><span class="brand-dot"></span>纯净装机箱</a>
+    <a class="brand" href="/"><span class="brand-dot"></span>纯净装机箱</a>
     <nav class="nav-links">
-      <a href="../index.html#advisor">选系统诊断器</a>
-      <a href="../index.html#guides">全部教程</a>
-      <a href="../index.html#toolkit">懒人工具包</a>
+      <a href="/#advisor">选系统诊断器</a>
+      <a href="/#guides">全部教程</a>
+      <a href="/#toolkit">懒人工具包</a>
     </nav>
   </div>
 </header>
 
 <main class="container">
-  <div class="breadcrumb"><a href="../index.html">首页</a> &gt; 信创避坑 &gt; 麒麟 / 统信 UOS 改 Win10</div>
+  <div class="breadcrumb"><a href="/">首页</a> &gt; 信创避坑 &gt; 麒麟 / 统信 UOS 改 Win10</div>
   <article class="article-shell">
     <h1>麒麟 / 统信 UOS 改 Win10 完整避坑指南：这 3 个坑踩了直接黑屏</h1>
     <div class="article-meta">更新日期：2026-12-06 · 适用场景：国产信创本、政企特价机改装 Windows</div>
@@ -56,7 +56,7 @@
       <p>麒麟与统信底层基于 Linux，磁盘分区格式默认为 <code>EXT4</code>，Windows 安装界面根本无法读取里面的文档。务必在原系统中先把重要资料完整拷贝到移动硬盘或 U 盘，再进入安装界面重新规划 <code>GPT + UEFI</code> 分区。</p>
 
       <h2>四、避坑 3：装前不备网卡驱动，装完变“断网砖头”</h2>
-      <p>华为、联想开天、长城等政企本经常使用特定型号无线网卡与硬盘控制器。最稳的顺序是：<strong>装系统前先去品牌官网按机身序列号把「无线网卡驱动」和「Intel VMD 驱动」下载好，直接拷进同一个装机 U 盘里</strong>。万一装完真没网，也可以参考 <a href="./install-rescue.html" style="color:#059669;font-weight:800;">手机 USB 共享网络 1 分钟救活教程 →</a></p>
+      <p>华为、联想开天、长城等政企本经常使用特定型号无线网卡与硬盘控制器。最稳的顺序是：<strong>装系统前先去品牌官网按机身序列号把「无线网卡驱动」和「Intel VMD 驱动」下载好，直接拷进同一个装机 U 盘里</strong>。万一装完真没网，也可以参考 <a href="/articles/install-rescue.html" style="color:#059669;font-weight:800;">手机 USB 共享网络 1 分钟救活教程 →</a></p>
     </div>
   </article>
 
@@ -74,10 +74,10 @@
 
 <footer class="footer">
   <div class="container footer-inner">
-    <div>© 2026 纯净装机箱 · <a href="../index.html" style="color:#34D399;">返回首页</a></div>
+    <div>© 2026 纯净装机箱 · <a href="/" style="color:#34D399;">返回首页</a></div>
     <div>免责声明：仅提供官方公开渠道指引，改装系统前请务必备份重要资料。</div>
   </div>
 </footer>
-<script src="../app.js"></script>
+<script src="/app.js"></script>
 </body>
 </html>
