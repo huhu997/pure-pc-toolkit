@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <style>
+      .f { font-family: "Microsoft YaHei UI", "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="480" rx="18" fill="url(#bgGrad)"/>
+  <circle cx="880" cy="60" r="180" fill="#F97316" opacity="0.14"/>
+  <!-- 顶部标签与品牌 -->
+  <rect x="44" y="34" width="210" height="34" rx="17" fill="#F97316" opacity="0.22" stroke="#F97316" stroke-width="1.5"/>
+  <text x="149" y="56" text-anchor="middle" fill="#F97316" font-size="15" font-weight="800" class="f">黑屏英文急救</text>
+  <text x="916" y="56" text-anchor="end" fill="#94A3B8" font-size="14" font-weight="700" class="f">纯净装机箱 · 一图看懂</text>
+  <!-- 标题 -->
+  <text x="44" y="114" fill="#FFFFFF" font-size="32" font-weight="900" class="f">Reboot and Select proper Boot device 修复</text>
+  <text x="44" y="146" fill="#CBD5E1" font-size="17" font-weight="500" class="f">意思是主板找不到启动硬盘，90% 不是主板烧了，按图 4 步立刻排查</text>
+  <!-- 核心视觉图解 -->
+  
+    <rect x="44" y="180" width="420" height="256" rx="16" fill="#0067B8" stroke="#7DD3FC" stroke-width="2.5"/>
+    <text x="72" y="232" fill="#FFFFFF" font-size="42" font-weight="900" class="f">:(</text>
+    <text x="72" y="276" fill="#FFFFFF" font-size="20" font-weight="800" class="f">开机黑屏找不到启动盘</text>
+    <rect x="72" y="300" width="350" height="44" rx="10" fill="#FACC15"/>
+    <text x="247" y="329" text-anchor="middle" fill="#0F172A" font-size="20" font-weight="900" class="f">Reboot and Select proper Boot device</text>
+    <text x="72" y="384" fill="#E0F2FE" font-size="15" class="f">提示：90% 非硬件损坏，切勿急着格盘！</text>
+    <rect x="492" y="180" width="424" height="256" rx="16" fill="#16243B" stroke="#10B981" stroke-width="2"/>
+    <text x="516" y="216" fill="#34D399" font-size="20" font-weight="900" class="f">✅ 现场快速修复要点</text>
+    <text x="516" y="252" fill="#E2E8F0" font-size="17" font-weight="600" class="f">1. 先拔掉所有普通 U 盘 / 移动硬盘重启</text><text x="516" y="294" fill="#E2E8F0" font-size="17" font-weight="600" class="f">2. 进 BIOS 将 Windows Boot Manager 排第一</text><text x="516" y="336" fill="#E2E8F0" font-size="17" font-weight="600" class="f">3. 核对 UEFI / Legacy 模式与系统匹配</text><text x="516" y="378" fill="#E2E8F0" font-size="17" font-weight="600" class="f">4. 台式机断电重插 SATA 或 M.2 固态硬盘</text>
+  
+</svg>

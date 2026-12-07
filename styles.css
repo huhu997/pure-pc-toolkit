@@ -348,6 +348,28 @@ code {
 .callout.info { background: var(--primary-soft); border-left: 4px solid var(--primary-bright); }
 .callout.warn { background: var(--danger-soft); border-left: 4px solid var(--danger); }
 
+/* 文章高清信息图样式 */
+.article-figure {
+  margin: 22px 0 26px;
+  background: #F8FAFC;
+  border: 1.5px solid var(--border);
+  border-radius: 16px;
+  padding: 12px;
+  text-align: center;
+}
+.article-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+.article-figure figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
 /* 页脚 */
 .footer {
   background: var(--dark);

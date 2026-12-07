@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <style>
+      .f { font-family: "Microsoft YaHei UI", "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="480" rx="18" fill="url(#bgGrad)"/>
+  <circle cx="880" cy="60" r="180" fill="#F59E0B" opacity="0.14"/>
+  <!-- 顶部标签与品牌 -->
+  <rect x="44" y="34" width="210" height="34" rx="17" fill="#F59E0B" opacity="0.22" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="149" y="56" text-anchor="middle" fill="#F59E0B" font-size="15" font-weight="800" class="f">信创改机避坑</text>
+  <text x="916" y="56" text-anchor="end" fill="#94A3B8" font-size="14" font-weight="700" class="f">纯净装机箱 · 一图看懂</text>
+  <!-- 标题 -->
+  <text x="44" y="114" fill="#FFFFFF" font-size="32" font-weight="900" class="f">麒麟 / 统信 UOS 改 Win10 架构自查图</text>
+  <text x="44" y="146" fill="#CBD5E1" font-size="17" font-weight="500" class="f">动手前先查处理器！ARM/自研架构装不了常规 Win10，别白买 U 盘折腾</text>
+  <!-- 核心视觉图解 -->
+  
+    <rect x="44" y="176" width="420" height="262" rx="16" fill="#2A1215" stroke="#EF4444" stroke-width="2"/>
+    <text x="68" y="214" fill="#FCA5A5" font-size="22" font-weight="900" class="f">❌ 装不了常规 Win10</text>
+    <text x="68" y="252" fill="#FECACA" font-size="17" font-weight="600" class="f">• 飞腾 (Phytium) ARM 架构</text><text x="68" y="286" fill="#FECACA" font-size="17" font-weight="600" class="f">• 鲲鹏 (Kunpeng) ARM 架构</text><text x="68" y="320" fill="#FECACA" font-size="17" font-weight="600" class="f">• 龙芯 (Loongson) 自研架构</text><text x="68" y="354" fill="#FECACA" font-size="17" font-weight="600" class="f">• 请保留原系统，切勿盲目格盘</text>
+    <rect x="496" y="176" width="420" height="262" rx="16" fill="#062E22" stroke="#10B981" stroke-width="2"/>
+    <text x="518" y="214" fill="#6EE7B7" font-size="22" font-weight="900" class="f">✅ 可以正常改 Win10</text>
+    <text x="518" y="252" fill="#D1FAE5" font-size="17" font-weight="600" class="f">• 英特尔 Intel / AMD 处理器</text><text x="518" y="286" fill="#D1FAE5" font-size="17" font-weight="600" class="f">• 兆芯 / 海光 (x86 架构)</text><text x="518" y="320" fill="#D1FAE5" font-size="17" font-weight="600" class="f">• BIOS 必须关闭 Secure Boot</text><text x="518" y="354" fill="#D1FAE5" font-size="17" font-weight="600" class="f">• 装前务必拷出 EXT4 资料+备网卡驱动</text>
+  
+</svg>

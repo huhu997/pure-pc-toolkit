@@ -16,6 +16,10 @@
     <div class="article-meta">更新日期：2026-12-06 · 适用场景：升级 Win11、超过 2TB 大硬盘、UEFI 启动报错</div>
     <div class="article-body">
       <p>重装 Win10/Win11 时，经常在选盘界面报错：<strong>「Windows 无法安装到这个磁盘。选中的磁盘具有 MBR 分区表。在 EFI 系统上，Windows 只能安装到 GPT 磁盘。」</strong>别盲目清空整块硬盘，先看如何无损转换：</p>
+      <figure class="article-figure">
+        <img src="/assets/images/mbr-to-gpt.svg" alt="Windows自带MBR2GPT命令不丢数据无损转换GPT分区流程图" width="960" height="480" loading="lazy" />
+        <figcaption>图：解决“选中的磁盘具有 MBR 分区表”报错，Windows 官方 MBR2GPT 无损转换 3 步法</figcaption>
+      </figure>
       <h2>方法 1：Windows 官方自带命令 MBR2GPT（最稳、零第三方软件）</h2>
       <div class="callout info">
         1. 右键开始菜单打开「终端（管理员）」或 CMD（管理员）；<br>

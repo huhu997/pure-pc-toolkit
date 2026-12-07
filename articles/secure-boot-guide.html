@@ -16,6 +16,10 @@
     <div class="article-meta">更新日期：2026-12-06 · 高频词：UEFI安全启动、无畏契约/Win11、U盘引导失败</div>
     <div class="article-body">
       <p>重装系统、装双系统或者玩部分网游（如无畏契约）时，经常碰到 <code>Secure Boot（安全启动）</code> 这个词。用一句大白话解释：<strong>它是主板自带的“门卫”，只放行带有微软或厂商正规数字签名的系统开机，拦截来路不明的引导程序。</strong></p>
+      <figure class="article-figure">
+        <img src="/assets/images/secure-boot-guide.svg" alt="BIOS安全启动Secure Boot开启与关闭适用场景对照图" width="960" height="480" loading="lazy" />
+        <figcaption>图：一张图看懂主板 BIOS 里的 Secure Boot（安全启动）什么时候该关、什么时候该开</figcaption>
+      </figure>
       <h2>什么时候必须【关闭（Disabled）】Secure Boot？</h2>
       <ul>
         <li>插上启动 U 盘（尤其是部分 PE 或 Linux 镜像）时，电脑报错 <code>Security Boot Fail</code> 或直接跳过 U 盘进原系统；</li>

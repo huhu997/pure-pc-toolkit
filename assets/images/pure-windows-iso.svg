@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <style>
+      .f { font-family: "Microsoft YaHei UI", "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="480" rx="18" fill="url(#bgGrad)"/>
+  <circle cx="880" cy="60" r="180" fill="#10B981" opacity="0.14"/>
+  <!-- 顶部标签与品牌 -->
+  <rect x="44" y="34" width="210" height="34" rx="17" fill="#10B981" opacity="0.22" stroke="#10B981" stroke-width="1.5"/>
+  <text x="149" y="56" text-anchor="middle" fill="#10B981" font-size="15" font-weight="800" class="f">纯净官方渠道</text>
+  <text x="916" y="56" text-anchor="end" fill="#94A3B8" font-size="14" font-weight="700" class="f">纯净装机箱 · 一图看懂</text>
+  <!-- 标题 -->
+  <text x="44" y="114" fill="#FFFFFF" font-size="32" font-weight="900" class="f">4 大真·纯净官方原版镜像获取指南</text>
+  <text x="44" y="146" fill="#CBD5E1" font-size="17" font-weight="500" class="f">认准 4.5G~6.5G 的 .iso 文件，彻底告别流氓下载器与全家桶</text>
+  <!-- 核心视觉图解 -->
+  
+    <rect x="44" y="176" width="420" height="262" rx="16" fill="#2A1215" stroke="#EF4444" stroke-width="2"/>
+    <text x="68" y="214" fill="#FCA5A5" font-size="22" font-weight="900" class="f">❌ 广告站流氓包特征</text>
+    <text x="68" y="252" fill="#FECACA" font-size="17" font-weight="600" class="f">• “高速下载器 / 一键装机助手”</text><text x="68" y="286" fill="#FECACA" font-size="17" font-weight="600" class="f">• 带 Ghost / 极速优化版字样</text><text x="68" y="320" fill="#FECACA" font-size="17" font-weight="600" class="f">• 下载下来仅几百 KB 的 .exe</text><text x="68" y="354" fill="#FECACA" font-size="17" font-weight="600" class="f">• 装完锁死主页+满屏弹窗</text>
+    <rect x="496" y="176" width="420" height="262" rx="16" fill="#062E22" stroke="#10B981" stroke-width="2"/>
+    <text x="518" y="214" fill="#6EE7B7" font-size="22" font-weight="900" class="f">✅ 4 大真纯净官方源</text>
+    <text x="518" y="252" fill="#D1FAE5" font-size="17" font-weight="600" class="f">• 1. 微软官网（最新 Win10/11）</text><text x="518" y="286" fill="#D1FAE5" font-size="17" font-weight="600" class="f">• 2. Next, I Tell You（带校验码）</text><text x="518" y="320" fill="#D1FAE5" font-size="17" font-weight="600" class="f">• 3. UUP dump（直连微软更新源）</text><text x="518" y="354" fill="#D1FAE5" font-size="17" font-weight="600" class="f">• 4. Massgrave（找 LTSC 最省心）</text>
+  
+</svg>

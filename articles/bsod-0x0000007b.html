@@ -16,6 +16,10 @@
     <div class="article-meta">更新日期：2026-12-06 · 核心原因：BIOS 硬盘模式不匹配</div>
     <div class="article-body">
       <p>重装完系统第一次开机、换了块硬盘或者重置过 BIOS 后，直接蓝屏报错 <code>0x0000007b</code>（Win10/11 显示为 <code>INACCESSIBLE_BOOT_DEVICE</code>）？<strong>90% 根本不用重装，进 BIOS 切一下硬盘模式立刻好！</strong></p>
+      <figure class="article-figure">
+        <img src="/assets/images/bsod-0x0000007b.svg" alt="开机蓝屏代码0x0000007b与INACCESSIBLE_BOOT_DEVICE通过BIOS切AHCI修复图" width="960" height="480" loading="lazy" />
+        <figcaption>图：蓝屏 0x0000007b / INACCESSIBLE_BOOT_DEVICE 修复示意图（切换 BIOS 硬盘模式）</figcaption>
+      </figure>
       <h2>第 1 步：进 BIOS 切换 SATA / VMD 硬盘模式</h2>
       <div class="callout info">
         1. 重启按 <code>F2</code> / <code>Del</code> / <code>F10</code> 进 BIOS；<br>

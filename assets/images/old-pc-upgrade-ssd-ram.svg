@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <style>
+      .f { font-family: "Microsoft YaHei UI", "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="480" rx="18" fill="url(#bgGrad)"/>
+  <circle cx="880" cy="60" r="180" fill="#F59E0B" opacity="0.14"/>
+  <!-- 顶部标签与品牌 -->
+  <rect x="44" y="34" width="210" height="34" rx="17" fill="#F59E0B" opacity="0.22" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="149" y="56" text-anchor="middle" fill="#F59E0B" font-size="15" font-weight="800" class="f">老本百元回春</text>
+  <text x="916" y="56" text-anchor="end" fill="#94A3B8" font-size="14" font-weight="700" class="f">纯净装机箱 · 一图看懂</text>
+  <!-- 标题 -->
+  <text x="44" y="114" fill="#FFFFFF" font-size="32" font-weight="900" class="f">花 100 块救老电脑：先换固态还是加内存？</text>
+  <text x="44" y="146" fill="#CBD5E1" font-size="17" font-weight="500" class="f">按 Ctrl+Shift+Esc 打开任务管理器看「性能」，10 秒精准锁定卡顿元凶</text>
+  <!-- 核心视觉图解 -->
+  
+      <rect x="44" y="182" width="262" height="252" rx="16" fill="#16243B" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="2"/>
+      <rect x="66" y="204" width="76" height="30" rx="8" fill="#F59E0B"/>
+      <text x="104" y="225" text-anchor="middle" fill="#090F1C" font-size="15" font-weight="900" class="f">STEP 01</text>
+      <text x="66" y="256" fill="#FFFFFF" font-size="20" font-weight="900" class="f">磁盘飙红换 SSD</text>
+      <text x="66" y="282" fill="#CBD5E1" font-size="16" font-weight="500" class="f">机械盘(HDD)常年 100%</text><text x="66" y="312" fill="#CBD5E1" font-size="16" font-weight="500" class="f">花 100~150 元换固态盘</text><text x="66" y="342" fill="#CBD5E1" font-size="16" font-weight="500" class="f">开机从 2 分钟缩到 15 秒</text>
+      <text x="322" y="316" text-anchor="middle" fill="#F59E0B" font-size="28" font-weight="900" class="f">→</text>
+    
+      <rect x="348" y="182" width="262" height="252" rx="16" fill="#16243B" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="2"/>
+      <rect x="370" y="204" width="76" height="30" rx="8" fill="#F59E0B"/>
+      <text x="408" y="225" text-anchor="middle" fill="#090F1C" font-size="15" font-weight="900" class="f">STEP 02</text>
+      <text x="370" y="256" fill="#FFFFFF" font-size="20" font-weight="900" class="f">内存飙红加条子</text>
+      <text x="370" y="282" fill="#CBD5E1" font-size="16" font-weight="500" class="f">开网页内存飙到 85%+</text><text x="370" y="312" fill="#CBD5E1" font-size="16" font-weight="500" class="f">确认有空槽且看清代数</text><text x="370" y="342" fill="#CBD5E1" font-size="16" font-weight="500" class="f">加 8G 组 16G 双通道</text>
+      <text x="626" y="316" text-anchor="middle" fill="#F59E0B" font-size="28" font-weight="900" class="f">→</text>
+    
+      <rect x="652" y="182" width="262" height="252" rx="16" fill="#16243B" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="2"/>
+      <rect x="674" y="204" width="76" height="30" rx="8" fill="#F59E0B"/>
+      <text x="712" y="225" text-anchor="middle" fill="#090F1C" font-size="15" font-weight="900" class="f">STEP 03</text>
+      <text x="674" y="256" fill="#FFFFFF" font-size="20" font-weight="900" class="f">零成本换 LTSC</text>
+      <text x="674" y="282" fill="#CBD5E1" font-size="16" font-weight="500" class="f">硬件正常但开机占 60%</text><text x="674" y="312" fill="#CBD5E1" font-size="16" font-weight="500" class="f">重装 Win10 LTSC 纯净版</text><text x="674" y="342" fill="#CBD5E1" font-size="16" font-weight="500" class="f">软硬结合流畅再战三年</text>
+      
+    
+</svg>
