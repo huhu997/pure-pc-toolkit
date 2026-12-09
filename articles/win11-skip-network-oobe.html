@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Win11首次开机跳过联网和微软账号登录：2026最新3种实测方法（24H2/25H2）｜纯净装机箱</title>
+  <meta name="description" content="新电脑开机或重装Win11卡在让我们为你连接到网络界面没有WiFi驱动怎么办？bypassnro失效怎么办？2026实测3种跳过Win11强制联网和微软账号登录、直接创建本地离线账户的方法。" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Win11 24H2/25H2 首次开机怎么跳过联网和微软账号？","acceptedAnswer":{"@type":"Answer","text":"在让我们为你连接到网络界面按 Shift+F10（笔记本按 Fn+Shift+F10）打开命令提示符，Win11 24H2/25H2 最新版直接输入 start ms-cxh:localonly 回车，无需重启即可弹窗创建纯本地账户；旧版 22H2/23H2 可输入 oobe\\bypassnro 自动重启后点击我没有Internet连接继续。"}}]}
+  </script>
+</head>
+<body>
+<header class="navbar"><div class="container nav-inner"><a class="brand" href="/"><span class="brand-dot"></span>纯净装机箱</a><nav class="nav-links"><a href="/#softbar">装机必备软件</a><a href="/#guides">全部教程</a><a href="/#toolkit">懒人工具包</a></nav></div></header>
+<main class="container">
+  <div class="breadcrumb"><a href="/">首页</a> &gt; 安装技巧 &gt; Win11 跳过联网与微软账号</div>
+  <article class="article-shell">
+    <h1>Win11 首次开机跳过联网与微软账号登录：2026 最新 3 种实测方法</h1>
+    <div class="article-meta">更新日期：2026-12-09 · 适用版本：Windows 11 家庭版 / 专业版（22H2 / 23H2 / 24H2 / 25H2）</div>
+    <div class="article-body">
+      <p>新买笔记本首次开机，或者刚重装完 Win11，走到<strong>「让我们为你连接到网络」</strong>这一步却发现根本没 WiFi 选项（缺无线网卡驱动），或者根本不想登录微软账号、不想被自动同步 OneDrive 和开启设备加密？下面 3 种方法按最新实测有效性从高到低排序，30 秒直接进桌面。</p>
+      <figure class="article-figure">
+        <img src="/assets/images/win11-skip-network-oobe.svg" alt="Win11首次开机OOBE界面跳过强制联网与微软账号登录的3种命令教程图" width="960" height="480" loading="lazy" />
+        <figcaption>图：Win11 卡在联网设置界面？按 Shift+F10 输入一行命令 30 秒创建纯本地离线账户</figcaption>
+      </figure>
+
+      <h2>为什么强烈建议先建「纯本地账户」再联网？</h2>
+      <ul>
+        <li><b>避免卡死在没 WiFi 驱动的死循环</b>：很多新主板/笔记本装完原版 Win11 还没 WiFi 驱动，必须先跳过联网进桌面装驱动。</li>
+        <li><b>防止自动开启 BitLocker 锁盘</b>：Win11 24H2 起登录微软账号会自动给系统盘加密，一旦忘记密钥极其麻烦（如已误锁可看 <a href="/articles/bitlocker-recovery.html">BitLocker 找回与关闭教程</a>）。</li>
+        <li><b>用户名干净不乱码</b>：登录微软账号会按邮箱前 5 位自动建 C 盘用户文件夹，部分专业软件容易报错；本地账户可自由取英文名（如 <code>Admin</code> 或 <code>User</code>）。</li>
+      </ul>
+
+      <h2>方法 1（24H2 / 25H2 最新必杀技 · 免重启）：<code>start ms-cxh:localonly</code></h2>
+      <p>微软在较新的 Win11 24H2/25H2 预览与正式镜像中逐步移除了旧的 bypassnro 脚本，遇到旧命令提示“不是内部或外部命令”时，直接用这条最新直通指令：</p>
+      <div class="callout info">
+        1. 拔掉网线（不要连 WiFi），停留在「选择国家/地区」或「让我们为你连接到网络」界面。<br>
+        2. 按键盘 <code>Shift + F10</code>（如果没反应，联想/惠普/华硕等笔记本请按 <code>Fn + Shift + F10</code>）弹出黑色命令提示符窗口。<br>
+        3. 用鼠标点一下黑框内部，准确输入：<br>
+        <code>start ms-cxh:localonly</code><br>
+        4. 按回车，屏幕会直接弹出经典的「为此电脑创建一个用户」窗口！输入英文用户名（密码留空直接点下一步），连重启都不用，直接进纯净桌面。
+      </div>
+
+      <h2>方法 2（经典通用法 · 适合 22H2 / 23H2 / 早期 24H2）：<code>oobe\bypassnro</code></h2>
+      <ol>
+        <li>同样拔掉网线，在联网界面按 <code>Shift + F10</code>（或 <code>Fn + Shift + F10</code>）调出命令提示符。</li>
+        <li>输入 <code>oobe\bypassnro</code>（注意中间是反斜杠 <code>\</code>，不是斜杠 <code>/</code>）并按回车。</li>
+        <li>电脑会立刻自动重启一次，重新走到联网界面时，右下角就会多出一个<b>「我没有 Internet 连接」</b>按钮。</li>
+        <li>点击它 → 再点左下角<b>「继续执行受限设置」</b>，即可创建纯本地账户进桌面。</li>
+      </ol>
+
+      <h2>方法 3（重装前一步到位）：用 Rufus 制盘时提前勾选绕过</h2>
+      <p>如果你正准备自己制作 Win11 启动 U 盘，完全不用记任何命令！使用开源免费工具 <strong>Rufus</strong> 写入微软官方 Win11 ISO 时，点击「开始」后会弹出自定义对话框，直接勾选：</p>
+      <ul>
+        <li>✅ <code>删除对 4GB+ RAM、安全启动和 TPM 2.0 的要求</code>（老电脑按需勾选）</li>
+        <li>✅ <code>删除对联机 Microsoft 帐户的要求</code></li>
+        <li>✅ <code>禁用 BitLocker 自动设备加密</code></li>
+      </ul>
+      <p>装完进桌面后如果发现没 WiFi 或没声音，别急着找杂牌驱动软件，直接按 <a href="/articles/no-sound-touchpad.html">重装后驱动补全正确顺序</a> 用手机 USB 共享网络跑一遍 Windows Update 即可全部自动配齐。</p>
+    </div>
+  </article>
+  <section class="cta-banner" style="margin-bottom:20px;"><div><h3>内置 Rufus 零广告便携版：<span>2026 纯净装机懒人工具包</span></h3><p>已整理好 Rufus / Ventoy 开源工具 + 6 章装机避坑 PDF 手册 + 4 大官方纯净镜像源。</p></div><div class="cta-right"><a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a><button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><div>© 2026 纯净装机箱 · <a href="/" style="color:#34D399;">返回首页</a></div><div>免责声明：进桌面后可在系统设置里随时手动登录微软账号同步正版激活授权。</div></div></footer>
+<script src="/app.js"></script>
+</body>
+</html>
