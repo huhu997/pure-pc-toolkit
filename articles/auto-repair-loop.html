@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>开机卡在自动修复 Automatic Repair 无限循环怎么办？5 步救回系统｜纯净装机箱</title>
+  <meta name="description" content="电脑开机反复进入「自动修复 / Automatic Repair」蓝屏循环、修复后仍进不了桌面怎么办？按拔外设、卸载最近更新、系统还原、重建引导、保 D 盘重装 5 步排查，资料不丢。" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "开机一直显示 Automatic Repair 自动修复循环进不去桌面怎么办？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "先拔掉所有 U 盘和外接设备，连续做两次启动修复；仍无效则进入高级选项卸载最近的质量更新或驱动，再用系统还原点回滚。如果仍循环，多半是引导配置损坏，可用启动盘重建 BCD，最后才考虑只格式化 C 盘重装并保留 D 盘资料。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "自动修复循环会删除 D 盘文件吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不会。启动修复、卸载更新、系统还原和重建引导都不动 D 盘。只有在最后一步重装系统时，务必只选中原 C 盘格式化，不要误选整块硬盘，D 盘资料即可完整保留。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="/"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="/#advisor">选系统诊断器</a>
+      <a href="/#guides">全部教程</a>
+      <a href="/#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="/">首页</a> &gt; 翻车急救 &gt; 自动修复无限循环</div>
+  <article class="article-shell">
+    <h1>开机卡在「自动修复 / Automatic Repair」无限循环怎么办？5 步救回系统不丢资料</h1>
+    <div class="article-meta">更新日期：2026-12-11 · 高频诱因：系统更新中断、驱动冲突、异常断电</div>
+    <div class="article-body">
+      <p>开机没有进桌面，而是反复弹出蓝色的<strong>「正在准备自动修复 / Automatic Repair」</strong>，修复完重启又回到同一界面？别急着重装。按下面 5 步从最轻的操作开始，<strong>绝大多数情况不用重装，更不会动 D 盘资料</strong>。</p>
+      <figure class="article-figure">
+        <img src="/assets/images/auto-repair-loop.svg" alt="开机卡在Automatic Repair自动修复无限循环的5步排查修复流程图" width="960" height="480" loading="lazy" />
+        <figcaption>图：自动修复循环按「拔外设 → 卸载更新 → 系统还原 → 重建引导 → 保 D 盘重装」从易到难排查</figcaption>
+      </figure>
+
+      <h2>第 1 步：拔掉所有 U 盘和外设，再做两次启动修复</h2>
+      <p>最常见乌龙：电脑上插着普通 U 盘、读卡器或移动硬盘，主板误把它们当成启动设备，导致修复反复失败。</p>
+      <ul>
+        <li>彻底断电，拔掉所有非必要 USB 设备，只留键盘鼠标；</li>
+        <li>重新开机，进入 <code>自动修复 → 高级选项 → 疑难解答 → 启动修复</code>；</li>
+        <li>修复完重启，如果又回到同一界面，<strong>再重复做一次启动修复</strong>。两次都失败再往下走。</li>
+      </ul>
+
+      <h2>第 2 步：卸载最近安装的质量更新或驱动</h2>
+      <div class="callout info">
+        在 <code>高级选项 → 疑难解答 → 高级选项 → 卸载更新</code> 里，优先选<b>「卸载最新的质量更新」</b>；如果是刚装过显卡、杀毒或虚拟机软件后才出问题，选<b>「卸载最新的功能更新」</b>或进安全模式卸掉刚装的驱动。<br>
+        这一步只回退更新/驱动，不会删除桌面和 D 盘文件。
+      </div>
+
+      <h2>第 3 步：有还原点就系统还原，比重装省事得多</h2>
+      <p>在 <code>高级选项 → 系统还原</code> 里，挑一个出问题之前日期的还原点恢复。系统还原只回退 C 盘的系统文件和注册表，<strong>个人文档、微信聊天记录和 D 盘资料都会保留</strong>。</p>
+      <p>如果没有还原点，可在 <code>启动设置 → 重启 → 按 F4 进安全模式</code>，卸载最近安装的软件或驱动后正常重启。</p>
+
+      <h2>第 4 步：还循环，多半是引导坏了，重建 BCD</h2>
+      <p>自动修复始终失败、报错 <code>0xc000000e</code> 或 <code>INACCESSIBLE_BOOT_DEVICE</code>，通常是引导配置损坏。用另一台电脑按 <a href="/articles/pure-windows-iso.html" style="color:#059669;font-weight:800;">官方原版 ISO 做启动 U 盘 →</a> 进修复环境，按 <a href="/articles/bsod-0xc000000e.html" style="color:#059669;font-weight:800;">3 条 bootrec 命令重建引导 →</a> 多数能直接回到原桌面。</p>
+      <p>如果开机报的是找不到启动硬盘，先看 <a href="/articles/reboot-select-boot-device.html" style="color:#059669;font-weight:800;">Reboot and Select proper Boot device 4 步排查 →</a>。</p>
+
+      <h2>第 5 步：以上全失效，保住 D 盘重装 C 盘</h2>
+      <p>这是最后手段。装系统前先确认 BitLocker 没有锁盘（<a href="/articles/bitlocker-recovery.html" style="color:#059669;font-weight:800;">找回/关闭密钥看这里 →</a>），把桌面和文档拷到 D 盘，再用官方启动盘安装，<strong>只选中原 C 盘格式化，千万别点「清理整块磁盘」</strong>。详细步骤见 <a href="/articles/install-rescue.html" style="color:#059669;font-weight:800;">装机翻车急救方案 →</a>。</p>
+
+      <div class="callout warn">
+        <b>别乱用第三方「一键修复大师」：</b>很多工具会顺手改主页、装全家桶。上面 5 步用的全是 Windows 自带功能和微软官方镜像，干净不伤系统。
+      </div>
+    </div>
+  </article>
+
+  <section class="cta-banner" style="margin-bottom:20px;">
+    <div>
+      <h3>备用工具：<span>2026 纯净装机懒人工具包</span></h3>
+      <p>内含 6 章高清 PDF 急救手册、零广告 Ventoy / Rufus 启动盘工具与 4 大官方原版镜像直链索引。</p>
+    </div>
+    <div class="cta-right">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a>
+      <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · <a href="/" style="color:#34D399;">返回首页</a></div>
+    <div>免责声明：操作分区或重装前请务必备份重要资料；修改引导后如异常可改回原设置。</div>
+  </div>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

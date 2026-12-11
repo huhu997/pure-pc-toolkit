@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <style>
+      .f { font-family: "Microsoft YaHei UI", "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="480" rx="18" fill="url(#bgGrad)"/>
+  <circle cx="880" cy="58" r="180" fill="#F87171" opacity="0.12"/>
+  <rect x="44" y="34" width="230" height="34" rx="17" fill="#F87171" opacity="0.22" stroke="#F87171" stroke-width="1.5"/>
+  <text x="159" y="56" text-anchor="middle" fill="#FCA5A5" font-size="15" font-weight="800" class="f">开机蓝屏急救</text>
+  <text x="916" y="56" text-anchor="end" fill="#94A3B8" font-size="14" font-weight="700" class="f">纯净装机箱 · 一图看懂</text>
+  <text x="44" y="114" fill="#FFFFFF" font-size="31" font-weight="900" class="f">开机卡在 Automatic Repair 无限循环</text>
+  <text x="44" y="146" fill="#CBD5E1" font-size="17" font-weight="500" class="f">修复完又回到同一界面？别急着重装，按从易到难 5 步救回系统，不丢 D 盘资料</text>
+  <rect x="44" y="180" width="300" height="256" rx="16" fill="#1E293B" stroke="#F87171" stroke-width="2"/>
+  <text x="68" y="218" fill="#FCA5A5" font-size="19" font-weight="900" class="f">典型症状</text>
+  <rect x="68" y="238" width="252" height="52" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="194" y="270" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800" class="f">正在准备自动修复</text>
+  <rect x="68" y="302" width="252" height="52" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="194" y="334" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800" class="f">修复后重启又回同一页</text>
+  <text x="68" y="386" fill="#E2E8F0" font-size="15" font-weight="700" class="f">常见诱因</text>
+  <text x="68" y="412" fill="#94A3B8" font-size="14" class="f">更新中断 / 驱动冲突 / 异常断电</text>
+  <rect x="368" y="180" width="548" height="256" rx="16" fill="#16243B" stroke="#10B981" stroke-width="2"/>
+  <text x="392" y="216" fill="#34D399" font-size="19" font-weight="900" class="f">5 步排查顺序（从轻到重）</text>
+  <text x="392" y="252" fill="#7DD3FC" font-size="15" font-weight="800" class="f">1. 拔掉所有 U 盘与外设，连续做两次启动修复</text>
+  <text x="392" y="286" fill="#7DD3FC" font-size="15" font-weight="800" class="f">2. 高级选项里卸载最近的质量更新或驱动</text>
+  <text x="392" y="320" fill="#7DD3FC" font-size="15" font-weight="800" class="f">3. 有还原点就系统还原，个人文件不动</text>
+  <text x="392" y="354" fill="#7DD3FC" font-size="15" font-weight="800" class="f">4. 引导坏了：用官方启动盘重建 BCD</text>
+  <text x="392" y="388" fill="#7DD3FC" font-size="15" font-weight="800" class="f">5. 最后手段：只格式化 C 盘重装，保住 D 盘</text>
+  <rect x="392" y="404" width="500" height="1" fill="#334155"/>
+  <text x="392" y="424" fill="#94A3B8" font-size="13" class="f">全程不用第三方修复大师，桌面与 D 盘资料默认保留</text>
+</svg>
