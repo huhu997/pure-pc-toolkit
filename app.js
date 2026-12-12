@@ -7,7 +7,7 @@ const TOOLKIT_CONFIG = {
 const CPA_LINKS = {
   quark: "https://pan.quark.cn/s/e497a90a4de4",   // 替换为你的任推邦夸克网盘/浏览器拉新链接
   doubao: "https://www.doubao.com/download/desktop", // 替换为你的豆包 PC 版拉新链接
-  qianwen: "https://tongyi.aliyun.com/",          // 替换为你的千问 PC 拉新链接
+  qianwen: "https://assets.qwenwork.cn/release/latest/qwenworkcn-setup-x64.exe?response-content-disposition=attachment%3Bfilename%3Dqwenworkcn-rentuibangdownload3410_setup-x64.exe", // 千问办公推广下载链接
   huorong: "https://www.huorong.cn/",             // 火绒安全官方（零弹窗口碑引流）
   wps: "https://www.wps.cn/",                     // 替换为你的 WPS 会员 CPS 推广链接
   ventoy: "https://pan.quark.cn/s/e497a90a4de4"   // 引导至夸克懒人工具包
