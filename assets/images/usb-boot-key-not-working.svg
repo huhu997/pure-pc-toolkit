@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <style>
+      .f { font-family: "Microsoft YaHei UI", "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="480" rx="18" fill="url(#bgGrad)"/>
+  <circle cx="880" cy="58" r="180" fill="#38BDF8" opacity="0.13"/>
+  <rect x="44" y="34" width="230" height="34" rx="17" fill="#38BDF8" opacity="0.22" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="159" y="56" text-anchor="middle" fill="#38BDF8" font-size="15" font-weight="800" class="f">启动盘排障</text>
+  <text x="916" y="56" text-anchor="end" fill="#94A3B8" font-size="14" font-weight="700" class="f">纯净装机箱 · 一图看懂</text>
+  <text x="44" y="114" fill="#FFFFFF" font-size="31" font-weight="900" class="f">U 盘启动键按了没反应</text>
+  <text x="44" y="146" fill="#CBD5E1" font-size="17" font-weight="500" class="f">Logo 一出现就连续轻敲，笔记本加 Fn；还进不去就按下面五步定位</text>
+  <rect x="44" y="180" width="300" height="256" rx="16" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+  <text x="68" y="218" fill="#7DD3FC" font-size="19" font-weight="900" class="f">三种典型症状</text>
+  <text x="68" y="258" fill="#E2E8F0" font-size="15" font-weight="700" class="f">1. 按 F12 / ESC 毫无反应</text>
+  <text x="68" y="296" fill="#E2E8F0" font-size="15" font-weight="700" class="f">2. 启动菜单里看不到 U 盘</text>
+  <text x="68" y="334" fill="#E2E8F0" font-size="15" font-weight="700" class="f">3. 选了 U 盘还是进原系统</text>
+  <rect x="68" y="360" width="252" height="56" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="86" y="383" fill="#FDE047" font-size="14" font-weight="800" class="f">多为按键方式 / BIOS 设置</text>
+  <text x="86" y="404" fill="#94A3B8" font-size="13" class="f">不是硬盘坏了，别急着清空</text>
+  <rect x="368" y="180" width="548" height="256" rx="16" fill="#16243B" stroke="#10B981" stroke-width="2"/>
+  <text x="392" y="216" fill="#34D399" font-size="19" font-weight="900" class="f">5 步排查顺序</text>
+  <text x="392" y="252" fill="#7DD3FC" font-size="15" font-weight="800" class="f">1. Logo 出现时连续轻敲，笔记本加 Fn</text>
+  <text x="392" y="286" fill="#7DD3FC" font-size="15" font-weight="800" class="f">2. BIOS 里开启 F12 Boot Menu</text>
+  <text x="392" y="320" fill="#7DD3FC" font-size="15" font-weight="800" class="f">3. 临时关闭 Secure Boot</text>
+  <text x="392" y="354" fill="#7DD3FC" font-size="15" font-weight="800" class="f">4. UEFI 配 GPT/FAT32，Legacy 配 MBR</text>
+  <text x="392" y="388" fill="#7DD3FC" font-size="15" font-weight="800" class="f">5. 换后置 USB 2.0 口，拔多余盘重做</text>
+  <text x="392" y="420" fill="#94A3B8" font-size="13" class="f">镜像从官方纯净源取，别用广告站一键装机盘</text>
+</svg>

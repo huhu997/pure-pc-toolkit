@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>U 盘启动键按了没反应？开机进不了启动菜单 5 步排查｜纯净装机箱</title>
+  <meta name="description" content="开机狂按 F12/ESC 没进启动菜单、U盘启动盘做了却还是进原系统？按 Fn 组合键、BIOS 开启启动菜单、关 Secure Boot、UEFI/Legacy 与 FAT32 格式、换 USB 口 5 步排查。" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "开机按 F12 没反应，进不了 U 盘启动菜单怎么办？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "先确认按键时机：出现品牌 Logo 时连续轻敲，不要长按；笔记本多数要按 Fn+F12。若仍无效，进 BIOS 开启 F12 Boot Menu，关闭 Secure Boot，并确认启动盘格式与 BIOS 引导模式匹配（UEFI 对应 GPT/FAT32，Legacy 对应 MBR）。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "U 盘启动盘做好了，为什么还是直接进原系统？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "常见原因是 BIOS 第一启动项仍是 Windows Boot Manager，或插了多个 U 盘/readreader 导致选错设备。拔掉其余外接存储，只留启动 U 盘，进 BIOS 手动把第一启动项设为带 UEFI 前缀的 U 盘名称即可。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="/"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="/#advisor">选系统诊断器</a>
+      <a href="/#guides">全部教程</a>
+      <a href="/#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="/">首页</a> &gt; 启动排障 &gt; U 盘启动键无效</div>
+  <article class="article-shell">
+    <h1>U 盘启动键按了没反应？开机进不了启动菜单 5 步排查</h1>
+    <div class="article-meta">更新日期：2026-12-12 · 高频场景：启动盘做好却进不去、按键无反应、直接进原系统</div>
+    <div class="article-body">
+      <p>启动盘做好了，开机狂按 <code>F12</code> / <code>ESC</code> 却一点反应没有；或者好不容易进了启动菜单，选了 U 盘还是直接进原来的系统。别急，按下面 5 步排查，<strong>九成是按键方式或 BIOS 设置问题，不是电脑坏了</strong>。</p>
+      <figure class="article-figure">
+        <img src="/assets/images/usb-boot-key-not-working.svg" alt="U盘启动键按了没反应进不了启动菜单的五步排查图" width="960" height="480" loading="lazy" />
+        <figcaption>图：按键方式 → BIOS 启动菜单 → Secure Boot → 引导模式/格式 → 换口重做，五步定位</figcaption>
+      </figure>
+
+      <h2>第 1 步：按键时机和 Fn 组合键要对</h2>
+      <ul>
+        <li><b>时机：</b>按下开机键后，屏幕一出现品牌 Logo 就<b>连续轻敲</b>（每秒 2 次），别一直长按；</li>
+        <li><b>笔记本：</b>多数要按 <code>Fn + F12</code> 或 <code>Fn + ESC</code>，单按 F 键会被系统当成调亮度/音量；</li>
+        <li><b>品牌对照：</b>看首页的 <a href="/#bootkeys" style="color:#059669;font-weight:800;">U 盘启动快捷键速查表 →</a>。</li>
+      </ul>
+
+      <h2>第 2 步：有些机型要先在 BIOS 打开启动菜单</h2>
+      <p>宏碁等机型默认禁用 F12 启动菜单：先按 <code>F2</code> 进 BIOS，在 Security 或 Boot 里把 <b>F12 Boot Menu</b> 改为 <code>Enabled</code>，按 F10 保存重启后再按 F12。少数政企本还要求先设 Supervisor Password 才能改启动项。</p>
+
+      <h2>第 3 步：关掉 Secure Boot 再试</h2>
+      <p>部分 PE 或 Linux 启动盘会被 Secure Boot 拦掉，表现为「按了没反应」或「Security Boot Fail」。进 BIOS 把 <code>Secure Boot</code> 改成 <code>Disabled</code> 后再试。装好官方系统后可再打开，详见 <a href="/articles/secure-boot-guide.html" style="color:#059669;font-weight:800;">Secure Boot 什么时候开/关 →</a>。</p>
+
+      <h2>第 4 步：启动盘格式要和引导模式匹配</h2>
+      <div class="callout info">
+        新电脑是 <b>UEFI + GPT</b>：启动盘用 <b>FAT32</b> 格式，Rufus 选 GPT/UEFI；<br>
+        老电脑是 <b>Legacy + MBR</b>：Rufus 选 MBR/BIOS 或 Legacy；<br>
+        不确定就用 Ventoy 做盘，它同时兼容两种模式。<br>
+        镜像一定从 <a href="/articles/pure-windows-iso.html" style="color:#059669;font-weight:800;">官方纯净源 →</a> 获取，别用广告站的一键装机盘。
+      </div>
+
+      <h2>第 5 步：换 USB 口、拔多余盘、重做启动盘</h2>
+      <ul>
+        <li>老机型优先插<b>后置 USB 2.0 口</b>，别用前置面板或 USB Hub；</li>
+        <li>拔掉其他 U 盘、移动硬盘、读卡器，避免 BIOS 选错设备；</li>
+        <li>还不行就换一个 U 盘，用 Rufus / Ventoy 重做一次启动盘。</li>
+      </ul>
+      <p>如果进启动菜单后提示找不到硬盘，看 <a href="/articles/intel-vmd-no-drive.html" style="color:#059669;font-weight:800;">Intel VMD 不认盘解法 →</a>；如果开机黑屏提示 Reboot and Select proper Boot device，看 <a href="/articles/reboot-select-boot-device.html" style="color:#059669;font-weight:800;">4 步修复 →</a>。</p>
+
+      <div class="callout warn">
+        <b>别乱清空整块硬盘：</b>启动失败只是「进不去安装界面」，硬盘和数据通常还在。操作分区前先备份，重装时只格式化原 C 盘。
+      </div>
+    </div>
+  </article>
+
+  <section class="cta-banner" style="margin-bottom:20px;">
+    <div>
+      <h3>工具备齐：<span>2026 纯净装机懒人工具包</span></h3>
+      <p>内含 6 章高清 PDF 急救手册、零广告 Ventoy / Rufus 便携版与 4 大官方原版镜像直链索引。</p>
+    </div>
+    <div class="cta-right">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a>
+      <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · <a href="/" style="color:#34D399;">返回首页</a></div>
+    <div>免责声明：修改 BIOS 设置后记得按 F10 保存退出；操作分区前请备份重要资料。</div>
+  </div>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

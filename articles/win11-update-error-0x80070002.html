@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windows 更新失败 0x80070002 / 0x80070020 怎么修？4 步原地修复｜纯净装机箱</title>
+  <meta name="description" content="Win10/Win11 更新卡在 0x80070002、0x80070020、0x80070424 怎么办？用系统自带疑难解答、DISM+SFC、重置 Windows Update 缓存、检查时间与磁盘空间 4 步修复，不重装系统。" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Windows 更新失败提示 0x80070002 一定要重装系统吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不用。0x80070002/0x80070020 多数是 Windows Update 缓存损坏、系统文件缺失或时间/网络设置不对。按顺序跑更新疑难解答、DISM + SFC、重置 SoftwareDistribution 缓存、检查磁盘空间和时间，绝大多数能原地修好。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "重置 Windows Update 缓存会删除个人文件吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不会。Standard做法是把 C:\\Windows\\SoftwareDistribution 文件夹改名为 SoftwareDistribution.old，让系统重建一个空缓存；桌面、文档、微信记录和已安装软件都不受影响。确认更新正常后可再删掉 .old 文件夹。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="/"><span class="brand-dot"></span>纯净装机箱</a>
+    <nav class="nav-links">
+      <a href="/#advisor">选系统诊断器</a>
+      <a href="/#guides">全部教程</a>
+      <a href="/#toolkit">懒人工具包</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="breadcrumb"><a href="/">首页</a> &gt; 翻车急救 &gt; Windows 更新报错</div>
+  <article class="article-shell">
+    <h1>Windows 更新失败 0x80070002 / 0x80070020 怎么修？4 步原地修复不重装</h1>
+    <div class="article-meta">更新日期：2026-12-12 · 适用系统：Windows 10 / Windows 11 家庭版与专业版</div>
+    <div class="article-body">
+      <p>Windows Update 转了半天，最后弹出<strong>「更新失败 0x80070002」</strong>或 <code>0x80070020</code>，别急着重装。这类报错绝大多数不是硬件坏了，而是<strong>更新缓存卡住、系统文件缺失、时间或网络设置不对</strong>。按下面 4 步从最轻的操作开始。</p>
+      <figure class="article-figure">
+        <img src="/assets/images/win11-update-error-0x80070002.svg" alt="Windows更新失败0x80070002与0x80070020四步修复流程图" width="960" height="480" loading="lazy" />
+        <figcaption>图：更新报错按「疑难解答 → DISM+SFC → 重置更新缓存 → 检查时间磁盘」四步排查</figcaption>
+      </figure>
+
+      <h2>第 1 步：先跑系统自带的 Windows 更新疑难解答</h2>
+      <p>打开 <code>设置 → 系统 → 疑难解答 → 其他疑难解答 → Windows 更新</code>，点「运行」，让它自动检测并修复更新组件问题。这是最安全的一步，不懂命令行也能做。</p>
+
+      <h2>第 2 步：用 DISM + SFC 修好系统文件</h2>
+      <div class="callout info">
+        右键开始菜单 → 打开「终端（管理员）」或 CMD（管理员），<b>保持联网</b>，依次输入：<br>
+        <code>DISM /Online /Cleanup-Image /RestoreHealth</code><br>
+        <code>sfc /scannow</code><br>
+        第一条可能跑 10~30 分钟，进度卡在 40% 别强关。跑完重启再试更新。
+      </div>
+
+      <h2>第 3 步：重置 Windows Update 缓存（最常命中）</h2>
+      <p>如果上面还不行，多半是 <code>SoftwareDistribution</code> 更新缓存损坏。继续在管理员终端里依次执行：</p>
+      <ul>
+        <li><code>net stop wuauserv</code>　停止更新服务</li>
+        <li><code>net stop bits</code>　停止后台传输服务</li>
+        <li><code>net stop cryptsvc</code>　停止加密服务</li>
+        <li>打开 <code>C:\Windows\</code>，把 <code>SoftwareDistribution</code> 文件夹<b>改名</b>为 <code>SoftwareDistribution.old</code>（不要直接删）</li>
+        <li>再依次执行 <code>net start cryptsvc</code>、<code>net start bits</code>、<code>net start wuauserv</code>，重启电脑</li>
+      </ul>
+      <p>系统会自动重建干净的更新缓存。<strong>桌面、文档、微信记录和已装软件完全不受影响</strong>。确认更新正常后再删掉那个 .old 文件夹。</p>
+
+      <h2>第 4 步：检查时间、磁盘空间和代理</h2>
+      <ul>
+        <li><b>时间不对会导致更新签名校验失败：</b>设置 → 时间和语言 → 打开「自动设置时间」和「自动设置时区」；</li>
+        <li><b>C 盘太满装不下更新：</b>至少留 15~20GB，可先看 <a href="/articles/c-drive-clean.html" style="color:#059669;font-weight:800;">C 盘 4 步安全清理 →</a>；</li>
+        <li><b>代理/VPN/安全软件拦截：</b>先关掉代理和 VPN，暂时退出第三方安全卫士再试。</li>
+      </ul>
+
+      <div class="callout warn">
+        <b>四步都无效？</b>可能当前系统组件损坏太深。用微软官方原版 ISO 做<a href="/articles/no-usb-reinstall.html" style="color:#DC2626;font-weight:800;">覆盖安装修复 →</a>，选「保留个人文件和应用」即可原地翻新系统，不用重装软件。镜像从哪下看 <a href="/articles/pure-windows-iso.html" style="color:#DC2626;font-weight:800;">官方纯净源索引 →</a>。
+      </div>
+    </div>
+  </article>
+
+  <section class="cta-banner" style="margin-bottom:20px;">
+    <div>
+      <h3>备用：<span>2026 纯净装机懒人工具包</span></h3>
+      <p>内含 6 章高清 PDF 急救手册、零广告 Ventoy / Rufus 便携版与 4 大官方原版镜像直链索引。</p>
+    </div>
+    <div class="cta-right">
+      <a class="btn btn-primary" href="https://pan.quark.cn/s/e497a90a4de4" target="_blank" rel="noopener">☁️ 夸克网盘直达</a>
+      <button class="btn btn-outline" type="button" onclick="copyPasscode()">提取码：Tfay（点击复制）</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 纯净装机箱 · <a href="/" style="color:#34D399;">返回首页</a></div>
+    <div>免责声明：操作前请确认重要资料已备份；修改系统服务前建议先创建还原点。</div>
+  </div>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
